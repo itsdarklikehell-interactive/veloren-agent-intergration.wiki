@@ -14,6 +14,8 @@ This is the operations and knowledge base for the project. For design docs, API 
 | [CI Configuration](CI-Configuration) | GitHub Actions setup using ci-templates |
 | [Build Troubleshooting](Build-Troubleshooting) | Fixing Rust build issues on stable toolchain |
 | [Hermes Integration](Hermes-Integration) | Connecting Hermes (A2A) to the agent via stdio/JSON |
+| [NSFW Prompt Pools](NSFW-Prompt-Pools) | batch_comfytester NSFW prompt pool libraries and gating rules |
+| [Cron Jobs & Automation](Cron-Jobs-Automation) | Scheduled Hermes cron jobs for quality review, docs, and morning briefing |
 
 ## Quick links
 
